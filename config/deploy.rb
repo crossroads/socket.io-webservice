@@ -6,7 +6,7 @@ set :deploy_to, '/opt/node/socket.io-webservice'
 set :linked_files, fetch(:linked_files, []).push('sites.yml', 'config.yml')
 set :linked_dirs, fetch(:linked_dirs, []).push('logs', 'node_modules')
 set :nvm_type, :user
-set :nvm_node, 'v22.22.2'
+set :nvm_node, 'v22.24.0'
 set :nvm_map_bins, %w{node npm yarn}
 
 namespace :npm do
